@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Implementación de Aplicaciones</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        p {
+            font-size: 1.1em;
+            max-width: 600px;
+            margin: 15px auto;
+        }
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+        .tarjeta {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            width: 300px;
+        }
+        .tarjeta img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .tarjeta h3 {
+            margin: 15px 0 5px;
+            color: #2c3e50;
+        }
+        .tarjeta p {
+            font-size: 0.9em;
+            padding: 0 15px 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>¡Bienvenido!</h1>
+        <p>Explora nuestro portal dedicado al desarrollo, despliegue e implementación de aplicaciones modernas.</p>
+    </header>
+
+    <main class="galeria">
+        <div class="tarjeta">
+            <img src="https://unsplash.com" alt="Código de programación">
+            <h3>Desarrollo de Código</h3>
+            <p>Creación y estructuración de software limpio y escalable.</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://unsplash.com" alt="Servidores y Nube">
+            <h3>Despliegue en la Nube</h3>
+            <p>Configuración de servidores e infraestructura para producción.</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://unsplash.com" alt="Monitoreo de aplicaciones">
+            <h3>Monitoreo y Pruebas</h3>
+            <p>Análisis de rendimiento y control de calidad continuo.</p>
+        </div>
+    </main>
+
+</body>
+</html>
